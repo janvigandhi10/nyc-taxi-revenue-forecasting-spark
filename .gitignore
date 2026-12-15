@@ -1,0 +1,11 @@
+# data is not versioned: see README "Data sources"
+*.parquet
+*.csv
+data/
+# credentials
+.env
+*accessKeys*.csv
+*service-account*.json
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store

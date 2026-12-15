@@ -1,0 +1,16 @@
+pyspark>=3.3
+pandas
+numpy
+polars
+pyarrow
+fastparquet
+matplotlib
+seaborn
+boto3
+requests
+gcsfs
+googlemaps
+shapely
+pyshp
+pyproj
+tqdm
